@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "snc-diff"
+version = "1.0.0"
+description = "SNC Diff — 办公文档对比工具（Word / Excel / PowerPoint / PDF）"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "SNC Diff" }]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+snc_diff = ["resources/*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]
+addopts = "-q"
